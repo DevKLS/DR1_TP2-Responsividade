@@ -1,0 +1,15 @@
+body {
+  background: #071225;
+  color: #e5e7eb;
+}
+.box {
+  max-width: 960px;
+  margin: 24px auto;
+  padding: 24px;
+  border: 1px solid #22324a;
+  border-radius: 14px;
+  background: #0f172a;
+}
+h1 {
+  font-size: 22px;
+}

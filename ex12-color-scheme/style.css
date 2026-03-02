@@ -1,0 +1,50 @@
+:root {
+  --bg: #ffffff;
+  --text: #111827;
+  --card: #e0f2fe;
+  --accent: #2563eb;
+}
+
+/* DARK MODE */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b1220;
+    --text: #facc15;
+    --card: #1e293b;
+    --accent: #ef4444;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  transition: 0.4s ease;
+}
+
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.card {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 12px;
+}
+
+h1 {
+  color: var(--accent);
+}
+
+img {
+  width: 100%;
+  margin-top: 15px;
+  border-radius: 12px;
+}

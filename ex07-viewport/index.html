@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ex07 - Viewport</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="grid">
+      <header>Header</header>
+      <nav>Nav / Menu</nav>
+
+      <main>
+        <h1>Exercício 07 — Viewport</h1>
+
+        <p>
+          Ao remover a meta viewport, em dispositivos móveis a página passa a
+          ser renderizada como se tivesse uma largura “padrão” maior (como de
+          desktop). Isso faz o conteúdo ficar “reduzido” e exige zoom para
+          leitura, prejudicando a responsividade.
+        </p>
+
+        <p>
+          Ao alterar o valor de <strong>initial-scale</strong>, o zoom inicial
+          muda: valores menores mostram mais conteúdo porém com texto menor, e
+          valores maiores aproximam o conteúdo deixando elementos maiores logo
+          no carregamento.
+        </p>
+
+        <p>
+          Ao testar valores como <strong>width=500</strong> ou
+          <strong>initial-scale=2</strong>, a largura virtual e o zoom mudam.
+          Com width fixo, o layout pode ficar com scroll/escala estranha em
+          telas diferentes; com scale=2, tudo inicia “ampliado”.
+        </p>
+
+        <p><a href="../index.html">← Voltar</a></p>
+      </main>
+
+      <aside>Aside</aside>
+      <footer>Footer</footer>
+    </div>
+  </body>
+</html>

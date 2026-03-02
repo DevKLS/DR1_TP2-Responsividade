@@ -1,0 +1,9 @@
+@import url("./base.css");
+
+/* AND: paisagem e largura mínima */
+@import url("./landscape.css") screen and (orientation: landscape) and
+  (min-width: 768px);
+
+/* OR (via vírgula): altura pequena OU largura muito grande */
+@import url("./tall.css") screen and (max-height: 600px),
+  screen and (min-width: 1200px);

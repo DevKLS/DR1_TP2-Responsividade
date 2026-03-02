@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ex01 - Picture</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Exercício 01 — Imagem fluída com &lt;picture&gt;</h1>
+
+      <picture>
+        <source media="(max-width: 576px)" srcset="../assets/img-576.jpg" />
+        <source media="(max-width: 992px)" srcset="../assets/img-992.jpg" />
+        <source media="(min-width: 993px)" srcset="../assets/img-1400.jpg" />
+        <img src="../assets/img-1400.jpg" alt="Imagem responsiva com picture" />
+      </picture>
+
+      <p><a href="../index.html">← Voltar</a></p>
+    </main>
+  </body>
+</html>
